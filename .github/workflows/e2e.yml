@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 26
-      - uses: koji-1009/setup-flutter@158060745e545426c27a6e9814e5c5486a5f7dd8 # v1.4.2
+      - uses: koji-1009/setup-flutter@8f106e1c7792616749847d16dc855d5e5b7c655c # v1.4.3
         with:
           channel: beta
           cache-sdk: false
