@@ -26,7 +26,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: koji-1009/setup-flutter@158060745e545426c27a6e9814e5c5486a5f7dd8 # v1.4.2
+      - uses: koji-1009/setup-flutter@8f106e1c7792616749847d16dc855d5e5b7c655c # v1.4.3
       - name: Build the example (JavaScript)
         working-directory: example
         run: flutter build web --base-href /web_address_bar/
